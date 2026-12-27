@@ -1,0 +1,28 @@
+.github/workflows/ci.yml
+  h_f3ef0ff4c98f5f 34
+CHANGELOG.md
+  h_f3ef0ff4c98f5f 8-18,58
+README.md
+  h_f3ef0ff4c98f5f 92
+docs/index.md
+  h_f3ef0ff4c98f5f 80
+docs/server.md
+  h_f3ef0ff4c98f5f 288
+pyproject.toml
+  h_f3ef0ff4c98f5f 3,21,28-29
+src/fastgrpc3/__init__.py
+  h_f3ef0ff4c98f5f 32
+uv.lock
+  h_f3ef0ff4c98f5f 117,151,173,175,177-196,476,481,483-502
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6b311933cadbf56399a1d31324cb10a411ece854",
+  "prompts": {},
+  "humans": {
+    "h_f3ef0ff4c98f5f": {
+      "author": "William Nauroy <william.nauroy@gmail.com>"
+    }
+  }
+}

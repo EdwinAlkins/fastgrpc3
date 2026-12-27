@@ -89,7 +89,7 @@ pip install "fastgrpc3[tonic]"     # + the Rust transport (experimental)
 pip install "fastgrpc3[docs]"      # + Swagger UI and the JSON gateway
 ```
 
-Python 3.12, 3.13 and 3.14. fastgrpc3 is at version 0.1: the API may still change.
+Python 3.12 to 3.15. fastgrpc3 is at version 0.1: the API may still change.
 A complete example, a bookstore service with its client and tests, is in
 [`examples/`](https://github.com/EdwinAlkins/fastgrpc3/tree/main/examples).
 

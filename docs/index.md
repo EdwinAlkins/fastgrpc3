@@ -77,7 +77,7 @@ pip install "fastgrpc3[tonic]"        # with the Rust transport (see Server > Tr
 pip install "fastgrpc3[docs]"         # with Swagger UI and the JSON gateway
 ```
 
-Python 3.12 or later (tested on 3.12, 3.13 and 3.14). The dependencies are `grpcio`,
+Python 3.12 or later (tested on 3.12 to 3.15). The dependencies are `grpcio`,
 `protoruf` and `pydantic`; there is no `protoc` to install.
 
 ## What is in the box

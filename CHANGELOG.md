@@ -5,6 +5,17 @@ All notable changes to this project are documented here. The format follows
 [Semantic Versioning](https://semver.org/) (0.x: the API may change between minor
 versions).
 
+## [0.1.3] - 2026-12-27
+
+### Added
+
+- Python 3.15: the test suite runs on it, on both transports (the tonic one has Python 3.15
+  wheels since fastgrpc3-transport 0.1.2).
+
+### Changed
+
+- Requires protoruf 0.6.0 or later, the first release with Python 3.15 wheels.
+
 ## [0.1.2] - 2026-11-02
 
 ### Documentation
@@ -44,6 +55,7 @@ First release: a FastAPI-like gRPC framework for Python on the protoruf codec.
 - Two transports: `grpc.aio` (default) and tonic, a Rust server (extra `fastgrpc3[tonic]`,
   experimental): `GrpcApp(transport=...)`, `FASTGRPC_TRANSPORT`, `available_transports()`.
 
+[0.1.3]: https://github.com/EdwinAlkins/fastgrpc3/releases/tag/v0.1.3
 [0.1.2]: https://github.com/EdwinAlkins/fastgrpc3/releases/tag/v0.1.2
 [0.1.1]: https://github.com/EdwinAlkins/fastgrpc3/releases/tag/v0.1.1
 [0.1.0]: https://github.com/EdwinAlkins/fastgrpc3/releases/tag/v0.1.0

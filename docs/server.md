@@ -285,7 +285,7 @@ pip install "fastgrpc3[tonic]"
 ```
 
 It ships wheels for Linux (x86_64, aarch64), macOS (arm64, x86_64) and Windows (x86_64),
-CPython 3.12 to 3.14; on Windows, `--workers` is not available with tonic.
+CPython 3.12 to 3.15; on Windows, `--workers` is not available with tonic.
 
 Choose it without changing the application, in this order of precedence:
 
